@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+  <title>Frontend Mentor | Ping coming soon page</title>
+
+</head>
+
+<body>
+  <main class="page-container">
+
+    <div class="brand-container">
+      <img src="./images/logo.svg" alt="brand-logo">
+    </div>
+
+    <section class="subscription-section">
+      <h1 class="page-title">We are launching <span id="bold-font">soon!</span></h1>
+      <p class="subscription-info">Subscribe and get notified</p>
+
+      <form action="#" method="post" id="subscription-form">
+        <div>
+          <input type="email" id="email" name="email" placeholder="Your email address...">
+          <p id="error-info">Please provide a valid email address</p>
+        </div>
+        <button type="submit" class="subscribe-btn">Notify Me</button>
+      </form>
+
+
+      <div class="illustration-dashboard">
+        <img src="./images/illustration-dashboard.png" alt="illustration-dashboard">
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <section class="contact-icons">
+      <!-- Facebook Icon -->
+      <a href="#" class="icon-container" id="facebook-icon">
+        <img src="./images/contact icons/Blue Icons/icons8-facebook-24.png" class="icon-default" alt="facebook icon blue">
+        <img src="./images/contact icons/White Icons/icons8-facebook-24.png" class="icon-hover" alt="facebook icon white">
+      </a>
+      <!-- Twitter Icon -->
+      <a href="#" class="icon-container" id="twitter-icon">
+        <img src="./images/contact icons/Blue Icons/icons8-twitter-bird-24.png" class="icon-default" alt="twitter icon">
+        <img src="./images/contact icons/White Icons/icons8-twitter-bird-24.png" class="icon-hover" alt="twitter icon white">
+      </a>
+      <!-- Instagram Icon -->
+      <a href="#" class="icon-container" id="instagram-icon">
+        <img src="./images/contact icons/Blue Icons/icons8-instagram-24.png" class="icon-default" alt="instagram icon">
+        <img src="./images/contact icons/White Icons/icons8-instagram-24.png" class="icon-hover" alt="instagram icon white">
+      </a>
+    </section>
+
+    <section class="copyright-section">
+      <p>&copy; Copyright Ping. All rights reserved.</p>
+    </section>
+    
+    <div class="attribution">
+      <p>Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>.</p>
+      <p>Coded by <a href="https://www.frontendmentor.io/profile/BiruMJ">Biru Basfore</a>.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
