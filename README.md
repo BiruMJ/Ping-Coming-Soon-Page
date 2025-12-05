@@ -34,7 +34,7 @@ Users should be able to:
 ### Links
 
 - Solution URL: [http://127.0.0.1:3000/JavaScript/Ping%20Single%20Column%20Coming%20Soon%20Page/ping-coming-soon-page-master/index.html#]
-- Live Site URL: [Add live site URL here]
+- Live Site URL: [https://birumj.github.io/Ping-Coming-Soon-Page/]
 
 ## My process
 
